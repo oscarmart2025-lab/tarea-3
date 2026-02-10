@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Marmolería Salem | Lápidas en Samayac Suchitepéquez</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Marmolería Salem en Samayac, Suchitepéquez. Fabricación de lápidas en mármol, granito, porcelanato, full color y bronce. Pregunte sin compromiso.">
+<meta name="keywords" content="marmolería Samayac, lápidas Samayac, lápidas Suchitepéquez, lápidas de mármol, lápidas de granito Guatemala">
+<meta name="author" content="Marmolería Salem">
+
+<style>
+:root{
+  --negro:#000;
+  --gris:#0b0b0b;
+  --dorado:#d4af37;
+  --dorado-claro:#f7e7a9;
+  --dorado-oscuro:#b8962e;
+}
+
+*{ box-sizing:border-box; }
+
+body{
+  margin:0;
+  font-family:'Segoe UI',Arial,sans-serif;
+  background:radial-gradient(circle at top,#1a1a1a,#000);
+  color:#e8e8e8;
+}
+
+header{
+  background:linear-gradient(180deg,rgba(0,0,0,.95),rgba(0,0,0,.85));
+  text-align:center;
+  padding:45px 20px 35px;
+  border-bottom:2px solid var(--dorado);
+}
+
+header img{
+  max-width:170px;
+  margin-bottom:15px;
+  filter:brightness(1.15) drop-shadow(0 0 8px rgba(212,175,55,.6));
+}
+
+header h1{
+  margin:5px 0;
+  font-size:36px;
+  letter-spacing:3px;
+  background:linear-gradient(90deg,var(--dorado-oscuro),var(--dorado-claro),var(--dorado-oscuro));
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+header p{ margin:6px 0; color:#f3e9c6; }
+header .ubicacion{ font-size:14px; color:var(--dorado-claro); }
+
+.btn-mapa{
+  display:inline-block;
+  margin-top:12px;
+  padding:10px 18px;
+  background:linear-gradient(135deg,var(--dorado-oscuro),var(--dorado-claro));
+  color:#000;
+  border-radius:25px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+nav{
+  background:#000;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  border-bottom:1px solid var(--dorado);
+}
+
+nav a{
+  color:var(--dorado);
+  padding:14px 22px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+section{
+  padding:50px 20px;
+  max-width:1200px;
+  margin:auto;
+}
+
+h2{
+  border-left:6px solid var(--dorado);
+  padding-left:15px;
+  color:var(--dorado);
+  margin-bottom:30px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:linear-gradient(180deg,#111,#050505);
+  border-radius:12px;
+  padding:25px;
+  border:1px solid rgba(212,175,55,.45);
+}
+
+.aviso{
+  font-size:13px;
+  color:var(--dorado-claro);
+  text-transform:uppercase;
+  margin-bottom:6px;
+}
+
+.card h3{ color:var(--dorado); margin-top:0; }
+
+.card ul{ padding-left:18px; }
+.card li{ margin-bottom:6px; }
+
+.btn{
+  margin-top:15px;
+  width:100%;
+  padding:12px;
+  background:linear-gradient(135deg,var(--dorado-oscuro),var(--dorado-claro));
+  border:none;
+  border-radius:8px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 16px rgba(212,175,55,.8);
+}
+
+.mapa{
+  margin-top:30px;
+  border:2px solid var(--dorado);
+  border-radius:12px;
+  overflow:hidden;
+}
+
+.whatsapp-float{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25d366;
+  color:#fff;
+  padding:15px 22px;
+  border-radius:50px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+footer{
+  background:#000;
+  color:var(--dorado);
+  text-align:center;
+  padding:25px;
+  border-top:2px solid var(--dorado);
+}
+</style>
+
+<!-- DATOS ESTRUCTURADOS PARA GOOGLE -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LocalBusiness",
+  "name":"Marmolería Salem",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"8 calle 4-38, a un costado de La Despensa Familiar",
+    "addressLocality":"Samayac",
+    "addressRegion":"Suchitepéquez",
+    "addressCountry":"GT"
+  },
+  "telephone":"+50247278389",
+  "url":"https://marmoleriasalem.com",
+  "description":"Fabricación de lápidas en mármol, granito, porcelanato, full color y bronce en Samayac, Suchitepéquez."
+}
+</script>
+
+<body>
+
+<header>
+  <img src="./logo-salem.png" alt="Marmolería Salem">
+  <h1>MARMOLERÍA SALEM</h1>
+  <p>Lápidas en mármol, granito, porcelanato y bronce</p>
+  <p class="ubicacion">
+    📍 8 calle 4-38, a un costado de La Despensa Familiar, Samayac, Suchitepéquez
+  </p>
+  <a class="btn-mapa" target="_blank"
+     href="https://www.google.com/maps/search/?api=1&query=8+calle+4-38+Samayac+Suchitepequez">
+     📍 Cómo llegar
+  </a>
+</header>
+
+<nav>
+  <a href="#marmol">Mármol</a>
+  <a href="#granito">Granito</a>
+  <a href="#fullcolor">Full Color</a>
+  <a href="#porcelanato">Porcelanato</a>
+  <a href="#bronce">Bronce</a>
+</nav>
+
+<a href="https://wa.me/50247278389" target="_blank" class="whatsapp-float">
+💬 Cotizar por WhatsApp
+</a>
+
+<!-- SECCIÓN MÁRMOL -->
+<section id="marmol">
+<h2>Lápidas en Mármol</h2>
+<div class="grid">
+
+<div class="card">
+<p class="aviso">Pregunte sin compromiso</p>
+<h3>Tallado Blanco</h3>
+<ul>
+<li>30x30</li>
+<li>30x40</li>
+<li>40x50</li>
+<li>50x60</li>
+<li>60x70</li>
+</ul>
+<button class="btn" onclick="cotizar('Mármol tallado blanco')">Cotizar</button>
+</div>
+
+<div class="card">
+<p class="aviso">Pregunte sin compromiso</p>
+<h3>Láser Blanco</h3>
+<ul>
+<li>30x30</li>
+<li>30x40</li>
+<li>40x50</li>
+<li>50x60</li>
+<li>60x70</li>
+</ul>
+<button class="btn" onclick="cotizar('Mármol láser blanco')">Cotizar</button>
+</div>
+
+<div class="card">
+<p class="aviso">Pregunte sin compromiso</p>
+<h3>Láser Verde</h3>
+<ul>
+<li>30x30</li>
+<li>30x40</li>
+<li>40x50</li>
+<li>50x60</li>
+<li>60x70</li>
+</ul>
+<button class="btn" onclick="cotizar('Mármol láser verde')">Cotizar</button>
+</div>
+
+</div>
+</section>
+
+<!-- SECCIÓN GRANITO -->
+<section id="granito">
+<h2>Lápidas en Granito</h2>
+<div class="grid">
+
+<div class="card">
+<p class="aviso">Pregunte sin compromiso</p>
+<h3>Blanco / Verde</h3>
+<ul>
+<li>30x30</li>
+<li>30x40</li>
+<li>40x50</li>
+<li>50x60</li>
+<li>60x70</li>
+</ul>
+<button class="btn" onclick="cotizar('Granito blanco y verde')">Cotizar</button>
+</div>
+
+<div class="card">
+<p class="aviso">Pregunte sin compromiso</p>
+<h3>Granito Negro</h3>
+<ul>
+<li>30x30</li>
+<li>30x40</li>
+<li>40x50</li>
+<li>50x60</li>
+<li>60x70</li>
+</ul>
+<button class="btn" onclick="cotizar('Granito negro')">Cotizar</button>
+</div>
+
+</div>
+</section>
+
+<!-- SECCIÓN FULL COLOR -->
+<section id="fullcolor">
+<h2>Lápidas Full Color</h2>
+<div class="grid">
+<div class="card">
+<p class="aviso">Pregunte sin compromiso</p>
+<ul>
+<li>30x30</li>
+<li>30x40</li>
+<li>40x50</li>
+<li>50x60</li>
+<li>60x70</li>
+</ul>
+<button class="btn" onclick="cotizar('Lápida full color')">Cotizar</button>
+</div>
+</div>
+</section>
+
+<!-- SECCIÓN PORCELANATO -->
+<section id="porcelanato">
+<h2>Porcelanato</h2>
+<div class="grid">
+<div class="card">
+<p class="aviso">Pregunte sin compromiso</p>
+<ul>
+<li>30x30</li>
+<li>30x40</li>
+<li>40x50</li>
+<li>50x60</li>
+</ul>
+<button class="btn" onclick="cotizar('Porcelanato')">Cotizar</button>
+</div>
+</div>
+</section>
+
+<!-- SECCIÓN BRONCE -->
+<section id="bronce">
+<h2>Bronce</h2>
+<div class="grid">
+
+<div class="card">
+<p class="aviso">Pregunte sin compromiso</p>
+<ul>
+<li>30x30</li>
+<li>30x40</li>
+<li>40x50</li>
+<li>50x60</li>
+</ul>
+<button class="btn" onclick="cotizar('Lápida en bronce')">Cotizar</button>
+</div>
+
+<div class="card">
+<p class="aviso">Pregunte sin compromiso</p>
+<ul>
+<li>Cristo 42 cm</li>
+<li>Cristo 32 cm</li>
+<li>Cristo 27 cm</li>
+<li>Guadalupe</li>
+</ul>
+<button class="btn" onclick="cotizar('Imagen religiosa en bronce')">Cotizar</button>
+</div>
+
+</div>
+</section>
+
+<!-- MAPA -->
+<section>
+<h2>📍 Ubicación</h2>
+<div class="mapa">
+<iframe
+  src="https://www.google.com/maps?q=8%20calle%204-38%20Samayac%20Suchitepequez&output=embed"
+  width="100%"
+  height="350"
+  style="border:0;"
+  allowfullscreen=""
+  loading="lazy">
+</iframe>
+</div>
+</section>
+
+<footer>
+<p>&copy; 2026 Marmolería Salem</p>
+<p>📞 WhatsApp: 4727-8389</p>
+<p>📍 8 calle 4-38, Samayac, Suchitepéquez</p>
+</footer>
+
+<script>
+function cotizar(producto){
+  const numero='47278389';
+  const mensaje=`Buenos días,
+
+Estoy interesado(a) en cotizar:
+
+• ${producto}
+
+Quedo atento(a). Gracias.`;
+  window.open(`https://wa.me/502${numero}?text=${encodeURIComponent(mensaje)}`,'_blank');
+}
+</script>
+
+</body>
+</html>
